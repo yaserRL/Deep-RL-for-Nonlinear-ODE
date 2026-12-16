@@ -1,0 +1,19 @@
+total_timesteps: 3000000
+task_name: "Hass_npjSysBio2017/PanRTK_finalModel"
+# episode_len: 1000
+train_env:
+  env_name: SNLSOpt-v0
+  env_kwargs: 
+    max_episode_steps: 500
+    task_name: ${env.task_name}
+    log_scale: false
+    
+
+  
+eval_env:
+  env_name: SNLSOpt-v0
+  env_kwargs:
+    max_episode_steps: 500
+    task_name: ${env.task_name}
+    log_scale: false
+

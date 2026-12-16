@@ -76,4 +76,3 @@ dependencies:
     - tzdata==2024.1
     - urllib3==2.2.2
     - werkzeug==3.0.3
-prefix: /Users/2bh/mambaforge/envs/ode

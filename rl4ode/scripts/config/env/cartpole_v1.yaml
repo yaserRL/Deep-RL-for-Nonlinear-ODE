@@ -1,0 +1,10 @@
+total_timesteps: 3000000
+episode_len: 1000
+train_env:
+  env_name: CartPole-v1
+  env_kwargs: {}
+
+  
+eval_env:
+  env_name: CartPole-v1
+  env_kwargs: {render_mode: rgb_array}
