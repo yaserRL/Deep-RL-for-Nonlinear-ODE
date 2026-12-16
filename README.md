@@ -1,7 +1,7 @@
 # Deep RL for nonlinear ODE models (RL4ODE)
 
-Reinforcement learning that tunes the solver tolerances while parameters of nonlinear ODE models are being fitted. A
-recurrent PPO agent chooses the relative and absolute tolerance at each optimisation step, through a Gymnasium
+A framework for using reinforcement learning to tune the solver tolerances while parameters of nonlinear ODE models are being
+fitted. A recurrent PPO agent chooses the relative and absolute tolerance at each optimisation step, through a Gymnasium
 environment connected to MATLAB and [Data2Dynamics](https://github.com/Data2Dynamics/d2d).
 
 ## Authors and origin
@@ -14,6 +14,9 @@ the original repository. MIT licence, copyright 2024 Baohe Zhang.
 
 Work in progress (last change: October 2024), with no published results. It needs MATLAB, Data2Dynamics and the
 `stepwise_snls` repository, which is not public, so it does not run from this repository alone.
+
+Known open points: the reward function is still a placeholder that returns 0, so no useful policy can be learned yet, and in
+log-scale mode the action is converted twice before it reaches MATLAB.
 
 # Installation
 1. Install Conda Env, See instruction [here](https://docs.anaconda.com/miniconda/)
