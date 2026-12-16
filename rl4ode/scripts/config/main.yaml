@@ -1,0 +1,20 @@
+_partial_: true
+defaults:
+  - algorithm: recurrent_ppo
+  - env: snls
+  
+
+seed: 0
+device: "cuda:0"
+verbose: 1
+total_timesteps: ${env.total_timesteps}
+normalize_actions: true
+
+hydra:
+  job:
+    chdir: false # defined for consistency across versions
+  run:
+    dir: ./exp/local/${now:%Y.%m.%d}/${algorithm.algorithm_name}_${env.train_env.env_name}_${seed}_${now:%H%M%S}
+  sweep:
+    dir: ./exp/local/${now:%Y.%m.%d}/${algorithm.algorithm_name}_${env.train_env.env_name}_${seed}_${now:%H%M%S}
+    subdir: ${hydra.job.num}
